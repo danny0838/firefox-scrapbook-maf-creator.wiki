@@ -1,4 +1,4 @@
-Welcome to Scrapbook MAF Creator.
+ScrapBook MAF creator X is an open project based on ScrapBook MAF creator.
 
 Scrapbook MAF Creator is an add-on for the excellent Scrapbook extension for Firefox which allows you to create a MAF (Mozilla Archive Format)
 file from a stored web site. The Mozilla Archive Format stores a web page and it's related content in a zip archive. You can learn more about MAF at
