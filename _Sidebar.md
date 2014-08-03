@@ -1,5 +1,5 @@
 * [Introduction](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki)
-* [Requirements](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/Requirements)
+* [Installation](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/Installation)
 * [Creating](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/Creating)
 * [Options](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/Preferences)
 * [Hints](https://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/Hints)
