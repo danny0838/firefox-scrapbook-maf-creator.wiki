@@ -1,4 +1,4 @@
-### ScrapBook MAF Creator X 1.1.5
+### [ScrapBook MAF Creator X 1.1.5](files/firefox-scrapbook-maf-creator-x-1.1.5.xpi)
 - UPDATE: Moved help documentation to the online wiki.
 - UPDATE: Added zh-tw localization.
 - UPDATE: Internal code optomization.
