@@ -11,7 +11,7 @@ Scrapbook MAF Creator stores *all* of your stored site data in the MAF archive. 
 Now, that's pretty cool.
 
 ## Installation
-Scrapbook X MAF Creator X must work with ScrapBook installed. Make sure you have a compatible ScrapBook version installed on your Firefox first.
+Scrapbook X MAF Creator must work with ScrapBook installed. Make sure you have a compatible ScrapBook version installed on your Firefox first.
 
 If you had other ScrapBook MAF Creator version installed on the Firefox, disable or remove all of them first to prevent a potential conflict.
 
