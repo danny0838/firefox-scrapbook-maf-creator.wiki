@@ -18,3 +18,17 @@ External links work just as they always did. Even better, you can store multiple
 site in it's own tab. So, you can store a group of related sites together and open them as one.
 
 Now, that's pretty cool.
+
+## Installation
+Scrapbook X MAF Creator X must work with ScrapBook installed. Make sure you have a compatible ScrapBook version installed on your Firefox first.
+
+If you had other ScrapBook MAF Creator version installed on the Firefox, disable or remove all of them first to prevent a potential conflict.
+
+Now, go to the downloads list below and download and install a desired version.
+
+## Downloads
+See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-maf-creator/master/RELEASE.txt) for the full revision history.
+
+* [ScrapBook X MAF Creator 1.1.7](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.7.xpi)
+* [ScrapBook X MAF Creator 1.1.6](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.6.xpi)
+* [ScrapBook X MAF Creator 1.1.5](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.5.xpi)
