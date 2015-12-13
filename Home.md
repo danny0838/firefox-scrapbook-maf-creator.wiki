@@ -15,12 +15,6 @@ Scrapbook X MAF Creator must work with ScrapBook installed. Make sure you have a
 
 If you had other ScrapBook MAF Creator version installed on the Firefox, disable or remove all of them first to prevent a potential conflict.
 
-Now, go to the downloads list below and download and install a desired version.
+Now, go to the [Firefox Addon](https://addons.mozilla.org/en-us/firefox/addon/scrapbookx-maf-creator/) page and install a desired version.
 
-## Downloads
-See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-maf-creator/master/RELEASE.txt) for the full revision history.
-
-* [ScrapBook X MAF Creator 1.1.8](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.8.xpi)
-* [ScrapBook X MAF Creator 1.1.7](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.7.xpi)
-* [ScrapBook X MAF Creator 1.1.6](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.6.xpi)
-* [ScrapBook X MAF Creator 1.1.5](http://github.com/danny0838/firefox-scrapbook-maf-creator/wiki/files/firefox-scrapbookx-maf-creator-1.1.5.xpi)
+The full revision history is available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-copypageinfo/master/RELEASE.txt).
